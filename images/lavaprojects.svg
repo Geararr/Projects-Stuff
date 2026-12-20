@@ -1,0 +1,24 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+	<defs>
+		<linearGradient id="g1" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(67.35,0,0,104.31,94,46)">
+			<stop offset="0" stop-color="#ffffff"/>
+			<stop offset="0" stop-color="#fc7000"/>
+			<stop offset="1" stop-color="#8305f2"/>
+		</linearGradient>
+		<linearGradient id="g2" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(66.34,0,0,106.61,56,40)">
+			<stop offset="0" stop-color="#ffffff"/>
+			<stop offset="0" stop-color="#fc7000"/>
+			<stop offset="1" stop-color="#8305f2"/>
+		</linearGradient>
+	</defs>
+	<style>
+		.s0 { fill: #000000 } 
+		.s1 { fill: url(#g1) } 
+		.s2 { fill: url(#g2) } 
+	</style>
+	<g id="Layer 1">
+		<path id="Shape 2" fill-rule="evenodd" class="s0" d="m201.5 0v201.5h-201.5v-201.5z"/>
+		<path id="P" fill-rule="evenodd" class="s1" d="m94 150.31v-104.31h31.86q17.54 0 26.48 7.97 9.01 7.89 9.01 23.2 0 15.44-9.01 23.33-8.94 7.89-26.48 7.89h-17.75v41.92zm31.86-92.71h-17.74v39.2h17.74q9.85 0 15.23-5.1 5.39-5.1 5.39-14.53 0-9.37-5.39-14.47-5.38-5.1-15.23-5.1z"/>
+		<path id="L" fill-rule="evenodd" class="s2" d="m56 146.61v-106.61h14.42v94.47h51.92v12.14z"/>
+	</g>
+</svg>
