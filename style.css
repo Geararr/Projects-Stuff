@@ -1,0 +1,102 @@
+:root {
+    --background-color: rgb(16, 22, 40);
+    --base-text-color: rgb(0, 157, 255);
+    --base-text-color-gradient: linear-gradient(#00ff6e, #009dff);
+    /* --divider-color: rgb(255, 64, 0); */
+    --card-border-color: rgb(0, 255, 187);
+    --card-color: rgb(0, 46, 75);
+    
+}
+
+body {
+    background-color: var(--background-color);
+    font-family: "JetBrains Mono", monospace;
+}
+
+.pg-title {
+    background: var(--base-text-color-gradient);
+    background-clip: text;
+    color: transparent;
+
+    font-weight: 500;
+
+    text-align: center;
+}
+
+.project-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.project-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    background-color: var(--card-color);
+    border: 1px solid var(--card-border-color);
+    border-radius: 8px;
+    width: 450px;
+    overflow: hidden;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: #bf00ff ;
+}
+
+.project-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.project-image-pack {
+    width: 100%;
+    height: 180px;
+    object-fit: fit;
+}
+
+.project-info {
+    padding: 20px;
+}
+
+.project-name {
+    margin: 0 0 10px 0;
+    color: var(--base-text-color);
+    font-size: 20px;
+    text-align: center;
+}
+
+.project-desc {
+    font-size: 14px;
+    color: var(--base-text-color);
+    line-height: 1.5;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.project-secondary-button {
+    font-family: "JetBrains Mono";
+    color: #bf00ff;
+    position: absolute;
+    bottom: 12px;
+    background-color: var(--card-color);
+    border: 1px solid var(--card-border-color);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    cursor: pointer;
+}
+.project-secondary-button:hover {
+    color: var(--base-text-color);
+    border-color: #bf00ff ;
+}
+
+img {
+    width: 12px;
+    height: 12px;
+    object-fit: contain;
+}
